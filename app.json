@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "student-attance",
-    "slug": "student-attance",
+    "name": "student-attedance",
+    "slug": "student-attedance",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
